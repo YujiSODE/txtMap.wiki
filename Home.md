@@ -9,5 +9,5 @@ ______
 Welcome to the txtMap wiki!
 
 # Contents
-1. Code examples: Scale and Pi
-2. Code examples: data mapping
+1. [Code examples: Scale and Pi](https://github.com/YujiSODE/txtMap/wiki/1.-Code-examples:-Scale-and-Pi)
+2. [Code examples: data mapping](https://github.com/YujiSODE/txtMap/wiki/2.-Code-examples:-data-mapping)
